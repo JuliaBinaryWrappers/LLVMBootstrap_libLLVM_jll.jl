@@ -1,0 +1,60 @@
+[[LLVMBootstrap_libLLVM]]
+arch = "aarch64"
+git-tree-sha1 = "b2fc55d02c61e095395e63fc736e610226d4308b"
+libc = "glibc"
+os = "linux"
+
+    [[LLVMBootstrap_libLLVM.download]]
+    sha256 = "896e8f027efdd799f64cc3627c277f65e7b7ba23e875baa612596ad7649677f8"
+    url = "https://github.com/JuliaBinaryWrappers/LLVMBootstrap_libLLVM_jll.jl/releases/download/LLVMBootstrap_libLLVM-v17.0.0/LLVMBootstrap_libLLVM.v17.0.0.aarch64-linux-gnu.tar.gz"
+[[LLVMBootstrap_libLLVM]]
+arch = "x86_64"
+git-tree-sha1 = "7e65b90317bd2ffc650169c8abc132988dadfdba"
+libc = "glibc"
+os = "linux"
+
+    [[LLVMBootstrap_libLLVM.download]]
+    sha256 = "83b650a346fedffd460d2d438e28d1897f0f6b8f7a69489cfb6c2175c902b0ea"
+    url = "https://github.com/JuliaBinaryWrappers/LLVMBootstrap_libLLVM_jll.jl/releases/download/LLVMBootstrap_libLLVM-v17.0.0/LLVMBootstrap_libLLVM.v17.0.0.x86_64-linux-gnu.tar.gz"
+
+[[LLVMBootstrap_libLLVM-build_log]]
+arch = "aarch64"
+git-tree-sha1 = "db185f78750ac4ffaab11fe05b7e0e34fc5b9154"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[LLVMBootstrap_libLLVM-build_log.download]]
+    sha256 = "4e35252f0070b8f1112a83173187d9e6bd7aaefa53d8572e331d2640187f421c"
+    url = "https://github.com/JuliaBinaryWrappers/LLVMBootstrap_libLLVM_jll.jl/releases/download/LLVMBootstrap_libLLVM-v17.0.0/LLVMBootstrap_libLLVM-build_log.v17.0.0.aarch64-linux-gnu.tar.gz"
+[[LLVMBootstrap_libLLVM-build_log]]
+arch = "x86_64"
+git-tree-sha1 = "870817010df009b76b653078c0d7bdf679ce9efc"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[LLVMBootstrap_libLLVM-build_log.download]]
+    sha256 = "cc120c27b250f5bda5e76df653372881b70091413e5cfddac332f5d7ae87639e"
+    url = "https://github.com/JuliaBinaryWrappers/LLVMBootstrap_libLLVM_jll.jl/releases/download/LLVMBootstrap_libLLVM-v17.0.0/LLVMBootstrap_libLLVM-build_log.v17.0.0.x86_64-linux-gnu.tar.gz"
+
+[[LLVMBootstrap_libLLVM-extract_log]]
+arch = "aarch64"
+git-tree-sha1 = "f268c2be564c9f467470742ad412644b438d34a3"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[LLVMBootstrap_libLLVM-extract_log.download]]
+    sha256 = "70c3c0be492628625cdaf4837b8dbf79f75b24136886c44c82864fecc806506b"
+    url = "https://github.com/JuliaBinaryWrappers/LLVMBootstrap_libLLVM_jll.jl/releases/download/LLVMBootstrap_libLLVM-v17.0.0/LLVMBootstrap_libLLVM-extract_log.v17.0.0.aarch64-linux-gnu.tar.gz"
+[[LLVMBootstrap_libLLVM-extract_log]]
+arch = "x86_64"
+git-tree-sha1 = "b765b6a988748cf81d5fd88a87f9c476bbce186a"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[LLVMBootstrap_libLLVM-extract_log.download]]
+    sha256 = "a6f404dbbe6fe385a37a0720df805fa92d960e6fbb3e6325cbdfe86954f92092"
+    url = "https://github.com/JuliaBinaryWrappers/LLVMBootstrap_libLLVM_jll.jl/releases/download/LLVMBootstrap_libLLVM-v17.0.0/LLVMBootstrap_libLLVM-extract_log.v17.0.0.x86_64-linux-gnu.tar.gz"
